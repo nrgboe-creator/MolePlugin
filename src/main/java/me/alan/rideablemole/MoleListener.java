@@ -13,7 +13,9 @@ import org.bukkit.inventory.*;
 import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.potion.*;
 import org.bukkit.scheduler.BukkitRunnable;
-import org.bukkit.util.*;
+import org.bukkit.util.Transformation;
+import org.bukkit.util.Vector;
+
 import org.joml.*;
 import java.util.*;
 
