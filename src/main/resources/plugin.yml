@@ -1,0 +1,9 @@
+name: RideableMole
+version: 1.0
+main: me.alan.rideablemole.RideableMole
+api-version: '1.21'
+commands:
+  mole:
+    description: Выдать предмет призыва ездового крота
+    usage: /mole
+    permission: rideablemole.give
