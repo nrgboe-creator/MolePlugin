@@ -1,3 +1,4 @@
+java
 package me.alan.rideablemole;
 
 import net.kyori.adventure.text.Component;
@@ -314,9 +315,9 @@ for (String tag : entity.getScoreboardTags()) {
 if (tag.startsWith(prefix)) {
 List parts = Arrays.asList(tag.substring(prefix.length()).split(":"));
 return new Vector3f(
-Float.parseFloat(parts.get(0)),
-Float.parseFloat(parts.get(1)),
-Float.parseFloat(parts.get(2))
+Float.parseFloat(String.valueOf(parts.get(0))),
+Float.parseFloat(String.valueOf(parts.get(1))),
+Float.parseFloat(String.valueOf(parts.get(2)))
 );
 }
 }
